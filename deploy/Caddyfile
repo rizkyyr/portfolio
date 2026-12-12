@@ -1,0 +1,27 @@
+# Caddy Reverse Proxy for VPS intoi (43.173.6.165)
+# DNS A Records on Cloudflare (Proxied / Full SSL):
+#   @            -> 43.173.6.165
+#   www          -> 43.173.6.165
+#   worktrack    -> 43.173.6.165
+#   dapurpetisah -> 43.173.6.165
+#   intoi        -> 43.173.6.165
+
+teukuriskirinaldi.cv, www.teukuriskirinaldi.cv {
+    encode gzip zstd
+    reverse_proxy 127.0.0.1:3000
+}
+
+worktrack.teukuriskirinaldi.cv {
+    encode gzip zstd
+    reverse_proxy 127.0.0.1:3001
+}
+
+dapurpetisah.teukuriskirinaldi.cv {
+    encode gzip zstd
+    reverse_proxy 127.0.0.1:3002
+}
+
+intoi.teukuriskirinaldi.cv {
+    encode gzip zstd
+    reverse_proxy 127.0.0.1:3003
+}

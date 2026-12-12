@@ -11,7 +11,7 @@ interface ContactSectionProps {
 
 const TOPICS: ContactFormInput["topic"][] = [
   "Kolaborasi Proyek",
-  "Infrastruktur & VPS",
+  "Infrastruktur & Server",
   "Diskusi Karier",
   "Lainnya",
 ];
@@ -114,7 +114,7 @@ export function ContactSection({ onNotify }: ContactSectionProps) {
             className="font-mono-meta text-xs font-medium uppercase tracking-wider"
             style={{ color: "var(--accent-text)" }}
           >
-            04 / Kontak & Kolaborasi
+            03 / Kontak & Kolaborasi
           </p>
           <h2
             id="contact-heading"
@@ -125,7 +125,7 @@ export function ContactSection({ onNotify }: ContactSectionProps) {
           </h2>
           <p className="mt-3 text-sm leading-relaxed sm:text-base" style={{ color: "var(--text-muted)" }}>
             Terbuka untuk diskusi seputar pengelolaan server dan jaringan enterprise, pembangunan
-            aplikasi operasional internal, maupun integrasi layanan di VPS.
+            aplikasi operasional internal, maupun integrasi sistem.
           </p>
 
           <div className="surface-card mt-6 space-y-4 p-5">

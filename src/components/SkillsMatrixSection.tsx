@@ -25,7 +25,7 @@ export function SkillsMatrixSection() {
               className="font-mono-meta text-xs font-medium uppercase tracking-wider"
               style={{ color: "var(--accent-text)" }}
             >
-              03 / Keahlian & Arsitektur Teknis
+              02 / Keahlian & Arsitektur Teknis
             </p>
             <h2
               id="skills-heading"

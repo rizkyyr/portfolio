@@ -3,7 +3,6 @@
 import React, { useCallback, useRef, useState } from "react";
 import { Navbar } from "./Navbar";
 import { Hero } from "./Hero";
-import { VpsEcosystemSection } from "./VpsEcosystemSection";
 import { CaseStudiesSection } from "./CaseStudiesSection";
 import { SkillsMatrixSection } from "./SkillsMatrixSection";
 import { ContactSection } from "./ContactSection";
@@ -27,7 +26,6 @@ export function PortfolioShell() {
       <Navbar />
       <main id="main-content">
         <Hero />
-        <VpsEcosystemSection onNotify={handleNotify} />
         <CaseStudiesSection />
         <SkillsMatrixSection />
         <ContactSection onNotify={handleNotify} />

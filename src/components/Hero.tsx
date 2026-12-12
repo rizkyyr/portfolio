@@ -1,6 +1,5 @@
 import React from "react";
-import { PROFILE, VPS_APPS } from "@/data/portfolio";
-import { IconExternal, IconServer } from "./Icons";
+import { CORE_FOCUS, PROFILE } from "@/data/portfolio";
 
 export function Hero() {
   return (
@@ -39,78 +38,50 @@ export function Hero() {
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <a href="#ecosystem" className="btn-primary">
-              Buka Ekosistem VPS
-            </a>
-            <a href="#projects" className="btn-secondary">
+            <a href="#projects" className="btn-primary">
               Lihat Studi Kasus
+            </a>
+            <a href="#contact" className="btn-secondary">
+              Hubungi Saya
             </a>
           </div>
         </div>
 
         <aside
-          aria-label="Direktori cepat subdomain VPS"
+          aria-label="Ringkasan fokus kerja"
           className="surface-card reveal-enter p-5 sm:p-6 lg:col-span-5"
         >
           <div
-            className="flex items-center justify-between gap-3 border-b pb-3.5"
+            className="border-b pb-3.5"
             style={{ borderColor: "var(--border)" }}
           >
-            <div className="flex items-center gap-2">
-              <span style={{ color: "var(--accent-text)" }}>
-                <IconServer className="h-4 w-4" />
-              </span>
-              <h2 className="text-sm font-semibold" style={{ color: "var(--text)" }}>
-                Hub Subdomain VPS ({PROFILE.vpsName})
-              </h2>
-            </div>
-            <span className="font-mono-meta text-xs" style={{ color: "var(--text-muted)" }}>
-              Root: {PROFILE.domain}
-            </span>
+            <h2 className="text-sm font-semibold" style={{ color: "var(--text)" }}>
+              Fokus Operasional & Rekayasa
+            </h2>
           </div>
 
           <ul className="mt-3 divide-y" style={{ borderColor: "var(--border)" }}>
-            {VPS_APPS.map((app) => (
-              <li key={app.id} className="py-3 first:pt-1 last:pb-0">
-                <a
-                  href={app.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex min-h-[44px] items-center justify-between gap-3 rounded-[6px] px-2 py-1.5 transition-colors hover:bg-[var(--surface-2)]"
-                >
-                  <div className="min-w-0">
-                    <p
-                      className="truncate text-sm font-semibold group-hover:underline"
-                      style={{ color: "var(--text)" }}
-                    >
-                      {app.name}
-                    </p>
-                    <p
-                      className="font-mono-meta truncate text-xs"
-                      style={{ color: "var(--text-muted)" }}
-                    >
-                      {app.subdomain}
-                    </p>
-                  </div>
+            {CORE_FOCUS.map((item) => (
+              <li key={item.index} className="py-3.5 first:pt-1 last:pb-0">
+                <div className="flex items-start gap-3">
                   <span
-                    className="inline-flex shrink-0 items-center gap-1 text-xs font-medium"
+                    className="font-mono-meta mt-0.5 text-xs font-medium"
                     style={{ color: "var(--accent-text)" }}
                   >
-                    <span>Buka</span>
-                    <IconExternal className="h-3.5 w-3.5" />
+                    {item.index}
                   </span>
-                </a>
+                  <div className="min-w-0">
+                    <p className="text-sm font-semibold" style={{ color: "var(--text)" }}>
+                      {item.title}
+                    </p>
+                    <p className="mt-1 text-xs leading-relaxed" style={{ color: "var(--text-muted)" }}>
+                      {item.detail}
+                    </p>
+                  </div>
+                </div>
               </li>
             ))}
           </ul>
-
-          <div
-            className="mt-4 border-t pt-3.5 text-xs"
-            style={{ borderColor: "var(--border)", color: "var(--text-muted)" }}
-          >
-            Setiap proyek berjalan pada container dan port terpisah di VPS Ubuntu melalui reverse
-            proxy dan Cloudflare SSL.
-          </div>
         </aside>
       </div>
     </section>

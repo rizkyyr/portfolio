@@ -3,20 +3,6 @@ export interface NavItem {
   href: string;
 }
 
-export interface VpsApp {
-  id: string;
-  name: string;
-  subdomain: string;
-  url: string;
-  port: number;
-  category: "Produktivitas" | "E-Commerce" | "HR & API";
-  featured?: boolean;
-  summary: string;
-  architecture: string;
-  stack: string[];
-  statusLabel: string;
-}
-
 export interface CaseStudy {
   id: string;
   index: string;
@@ -41,7 +27,6 @@ export const PROFILE = {
   name: "Teuku Riski Rinaldi",
   role: "IT Support Supervisor & Full-Stack / System Operations Engineer",
   domain: "teukuriskirinaldi.cv",
-  vpsName: "intoi",
   email: "teukuriskirinaldi@gmail.com",
   githubUsername: "rizkyyr",
   githubUrl: "https://github.com/rizkyyr",
@@ -51,55 +36,26 @@ export const PROFILE = {
 };
 
 export const NAV_ITEMS: NavItem[] = [
-  { label: "Ekosistem VPS", href: "#ecosystem" },
   { label: "Studi Kasus", href: "#projects" },
   { label: "Keahlian", href: "#skills" },
   { label: "Kontak", href: "#contact" },
 ];
 
-export const VPS_APPS: VpsApp[] = [
+export const CORE_FOCUS = [
   {
-    id: "worktrack-pro",
-    name: "WorkTrack Pro",
-    subdomain: "worktrack.teukuriskirinaldi.cv",
-    url: "https://worktrack.teukuriskirinaldi.cv",
-    port: 3001,
-    category: "Produktivitas",
-    featured: true,
-    summary:
-      "Aplikasi pencatatan log laporan pekerjaan harian, manajemen catatan (notes), dan pelacakan progres tugas operasional secara terstruktur.",
-    architecture:
-      "Container Next.js terisolasi di balik Caddy Reverse Proxy dan Cloudflare SSL dengan koneksi database PostgreSQL melalui Prisma ORM.",
-    stack: ["Next.js", "TypeScript", "Prisma ORM", "PostgreSQL", "Supabase"],
-    statusLabel: "Subdomain VPS",
+    index: "01",
+    title: "Operasional Infrastruktur & Jaringan",
+    detail: "Administrasi Linux/Windows Server, MikroTik VLAN & VPN, Active Directory, dan Enterprise NAS.",
   },
   {
-    id: "dapur-petisah",
-    name: "Dapur Petisah",
-    subdomain: "dapurpetisah.teukuriskirinaldi.cv",
-    url: "https://dapurpetisah.teukuriskirinaldi.cv",
-    port: 3002,
-    category: "E-Commerce",
-    summary:
-      "Aplikasi katalog dan online storefront untuk produk bahan pangan segar serta bumbu khas Medan dengan alur pemesanan yang ringkas.",
-    architecture:
-      "Service storefront mandiri pada port terpisah di VPS Ubuntu, terhubung melalui routing subdomain Cloudflare.",
-    stack: ["Next.js", "React", "Tailwind CSS", "Docker"],
-    statusLabel: "Subdomain VPS",
+    index: "02",
+    title: "Aplikasi Web & Mobile Internal",
+    detail: "Pengembangan Next.js, React, TypeScript, Laravel, serta pengujian dan rilis Android & iOS.",
   },
   {
-    id: "intoi-hr",
-    name: "Intoi HR & Attendance API / Dashboard",
-    subdomain: "intoi.teukuriskirinaldi.cv",
-    url: "https://intoi.teukuriskirinaldi.cv",
-    port: 3003,
-    category: "HR & API",
-    summary:
-      "Backend layanan dan prototipe sistem manajemen absensi serta HR berbasis mobile untuk pencatatan kehadiran dan pengelolaan data karyawan.",
-    architecture:
-      "REST API dan dashboard internal dalam container terpisah untuk isolasi beban kerja dan keamanan endpoint.",
-    stack: ["Node.js", "TypeScript", "PostgreSQL", "Redis", "Docker"],
-    statusLabel: "Subdomain VPS",
+    index: "03",
+    title: "Database, IoT & Otomasi AI",
+    detail: "Optimasi PostgreSQL/MySQL, integrasi sensor Tuya IoT, OCR KTP, dan RAG Chatbot SOP IT.",
   },
 ];
 

@@ -30,12 +30,12 @@ export function CaseStudiesSection() {
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p
-            className="font-mono-meta text-xs font-medium uppercase tracking-wider"
-            style={{ color: "var(--accent-text)" }}
-          >
-            02 / Studi Kasus Proyek Nyata
-          </p>
+            <p
+              className="font-mono-meta text-xs font-medium uppercase tracking-wider"
+              style={{ color: "var(--accent-text)" }}
+            >
+              01 / Studi Kasus Proyek Nyata
+            </p>
           <h2
             id="projects-heading"
             className="mt-2 font-bold"

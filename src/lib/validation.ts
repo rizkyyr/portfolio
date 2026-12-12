@@ -11,7 +11,7 @@ export const contactSchema = z.object({
     .trim()
     .email("Format alamat email tidak valid.")
     .max(150, "Alamat email terlalu panjang."),
-  topic: z.enum(["Kolaborasi Proyek", "Infrastruktur & VPS", "Diskusi Karier", "Lainnya"]),
+  topic: z.enum(["Kolaborasi Proyek", "Infrastruktur & Server", "Diskusi Karier", "Lainnya"]),
   message: z
     .string()
     .trim()
